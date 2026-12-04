@@ -1,0 +1,20 @@
+{
+  "key.sandevistan.activate": "Сандевистан вкл/выкл",
+  "key.category.sandevistan": "Сандевистан",
+  "msg.sandevistan.recharging": "Сандевистан перезаряжается: %s%%",
+  "hud.sandevistan.title": "SANDEVISTAN",
+  "hud.sandevistan.active": "РАБОТА %s с",
+  "hud.sandevistan.recharge": "ЗАРЯДКА %s%%",
+  "hud.sandevistan.ready": "ГОТОВ",
+  "key.sandevistan.scan": "Режим сканирования",
+  "hud.sandevistan.scan.title": "РЕЖИМ СКАНИРОВАНИЯ",
+  "hud.sandevistan.scan.targets": "ЦЕЛИ: %s",
+  "hud.sandevistan.scan.hardness": "Прочность: %s",
+  "key.sandevistan.script_ignite": "Скрипт: Поджог",
+  "hud.sandevistan.scan.range": "ДАЛЬНОСТЬ: %s м",
+  "hud.sandevistan.scan.breaking": "Разрушение: %s%% (ещё %s с)",
+  "hud.sandevistan.scan.breaktime": "Ломать: %s с",
+  "hud.sandevistan.scan.unbreakable": "Не ломается",
+  "hud.sandevistan.scan.script": "[%s] Скрипт: ПОДЖОГ",
+  "hud.sandevistan.scan.script_cd": "[%s] Скрипт: ПОДЖОГ (%s с)"
+}

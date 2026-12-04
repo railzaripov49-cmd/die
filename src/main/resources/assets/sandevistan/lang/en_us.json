@@ -1,0 +1,20 @@
+{
+  "key.sandevistan.activate": "Toggle Sandevistan",
+  "key.category.sandevistan": "Sandevistan",
+  "msg.sandevistan.recharging": "Sandevistan recharging: %s%%",
+  "hud.sandevistan.title": "SANDEVISTAN",
+  "hud.sandevistan.active": "ONLINE %s s",
+  "hud.sandevistan.recharge": "RECHARGE %s%%",
+  "hud.sandevistan.ready": "READY",
+  "key.sandevistan.scan": "Scan mode",
+  "hud.sandevistan.scan.title": "SCAN MODE",
+  "hud.sandevistan.scan.targets": "TARGETS: %s",
+  "hud.sandevistan.scan.hardness": "Hardness: %s",
+  "key.sandevistan.script_ignite": "Script: Ignite",
+  "hud.sandevistan.scan.range": "RANGE: %s m",
+  "hud.sandevistan.scan.breaking": "Breaking: %s%% (%s s left)",
+  "hud.sandevistan.scan.breaktime": "Break time: %s s",
+  "hud.sandevistan.scan.unbreakable": "Cannot be broken",
+  "hud.sandevistan.scan.script": "[%s] Script: IGNITE",
+  "hud.sandevistan.scan.script_cd": "[%s] Script: IGNITE (%s s)"
+}
